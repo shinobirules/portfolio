@@ -17,10 +17,10 @@ export default function Portfolio() {
             Crafting content that connects people to products, through stories that entertain, inform, and inspire action.
           </p>
 
-          <div className="mt-5 flex justify-center gap-4 items-center text-sm">
+          <div className="mt-5 flex flex-wrap justify-center gap-3 items-center text-sm">
             <a
               href="https://www.youtube.com/@TheShinobiClan"
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
               target="_blank"
               rel="noreferrer"
             >
@@ -30,7 +30,7 @@ export default function Portfolio() {
 
             <a
               href="https://x.com/a_fresh_shinobi"
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
               target="_blank"
               rel="noreferrer"
             >
@@ -40,7 +40,7 @@ export default function Portfolio() {
 
             <a
               href="mailto:suman.rahul46@gmail.com"
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
             >
               <Mail size={16} />
               suman.rahul46@gmail.com
@@ -165,10 +165,10 @@ export default function Portfolio() {
 
         {/* FOOTER */}
         <footer className="mt-10 text-center text-sm text-gray-600">
-          <div className="mt-5 flex justify-center gap-4 items-center text-sm">
+          <div className="mt-5 flex flex-wrap justify-center gap-3 items-center text-sm">
             <a
               href="https://www.youtube.com/@TheShinobiClan"
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
               target="_blank"
               rel="noreferrer"
             >
@@ -178,7 +178,7 @@ export default function Portfolio() {
 
             <a
               href="https://x.com/a_fresh_shinobi"
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
               target="_blank"
               rel="noreferrer"
             >
@@ -188,7 +188,7 @@ export default function Portfolio() {
 
             <a
               href="mailto:suman.rahul46@gmail.com"
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 py-1.5 rounded-md bg-white shadow-sm border border-gray-200 hover:shadow-md"
             >
               <Mail size={16} />
               suman.rahul46@gmail.com
